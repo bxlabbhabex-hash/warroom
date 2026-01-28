@@ -1,0 +1,9 @@
+{
+  "name": "INTERVIEW_WAR_ROOM | bxLabs Elite Copilot",
+  "short_name": "WarRoom",
+  "description": "The ultimate AI Interview Assistant. Securely designed by bxLabs. Protected by bxSecurity. Powered by Gemini Live.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
